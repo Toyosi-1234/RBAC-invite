@@ -9,13 +9,12 @@ Backend API service for **HRStack**, built with Node.js, Express 5, and Prisma 7
 - **Database & ORM:** PostgreSQL with Prisma 7 (`@prisma/client`, `@prisma/adapter-pg`, `pg`)
 - **Authentication:** JWT (`jsonwebtoken`), `bcryptjs`, Google OAuth (`google-auth-library`)
 - **Email:** Nodemailer (`nodemailer`)
-- **Quality & Testing:** ESLint (`eslint`), Node.js Test Runner (`node --test`), GitHub Actions, Dependabot, Gemini Code Assist
+- **Quality & Testing:** ESLint (`eslint`), Node.js Test Runner (`node --test`), GitHub Actions, Dependabot
 
 ## Project Structure
 
 ```text
 .
-├── .gemini/                  # Gemini Code Assist configuration & style guide
 ├── .github/                  # GitHub Actions workflows, Dependabot, CODEOWNERS
 ├── prisma/
 │   ├── migrations/           # Prisma database migrations
