@@ -1,24 +1,17 @@
 const env = require("./config/env");
 
 const express = require("express");
-const cors = require("cors");
 
-const prisma = require("./config/prisma");
-const { redis, checkRedisHealth } = require("./config/redis");
-
-const { logger, requestLogger } = require("./utils/logger");
-const { notFoundHandler, errorHandler } = require("./middleware/errorHandler");
+const prisma = require("./config/prisma")
 
 const authRoutes = require("./routes/authRoutes");
 const workspaceRoutes = require("./features/taskFlows/routes/workspaceRoutes");
 const roleRoutes = require("./routes/roleRoute");
 const invitationRoutes = require("./routes/invitationRoute");
 const notificationRoutes = require("./routes/notificationRoute");
-
-const holidayRoutes = require("./routes/holidayRoutes");
-const onboardingRoutes = require("./routes/onboardingRoutes");
-const offboardingRoutes = require("./routes/offboardingRoutes");
 const analyticsRoutes = require("./routes/analyticsRoutes");
+
+
 const cors = require("cors");
 const { redis, checkRedisHealth } = require("./config/redis");
 const { logger, requestLogger } = require("./utils/logger");
